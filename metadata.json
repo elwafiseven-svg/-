@@ -1,0 +1,6 @@
+{
+  "name": "نصف القيمة",
+  "description": "منصة إعلانات مبوبة لبيع وشراء السيارات، العقارات، الأجهزة، والأثاث بأفضل قيمة وسومات شفافة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
